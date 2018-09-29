@@ -42,3 +42,12 @@ La planificación y administración de este proyecto se basó en los principios 
 [[https://drive.google.com/file/d/1S3xi4FMB5nWCCXZ1MUMI5eR_lfqG7hHl/view?usp=sharing][img]]
 #+END_QUOTE
 *** Descomposición de cada historia de usuario en tareas
+Tareas para =Encapsular datos de cualquier tipo=:
+1. 
+Tareas para =Gestionar memoria mediante operadores sobrecargados=:
+1. 
+Tareas para =Administrar MPointer existentes en tiempo real=:
+1. 
+Tareas para =Comprobar funcionalidad=:
+1. 
+*** Asignación de tareas a cada miembro del equipo
