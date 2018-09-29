@@ -33,8 +33,15 @@ La planificación y administración de este proyecto se basó en los principios 
     3.	Administrar MPointer existentes en tiempo real
     4.	Comprobar funcionalidad
 *Distribución de historias de usuario por criticidad y secuencia de uso*
-[[https://goo.gl/images/pfG6VF]]
+#+BEGIN_QUOTE
+[[https://drive.google.com/file/d/1KqTgmYdnOV-MfvmMR9oBtl78ukDyNQgl/view?usp=sharing][img]]
+#+END_QUOTE
 *Minimal system span*
-
+#+BEGIN_QUOTE
+[[https://drive.google.com/file/d/1Sx50R5aBr82itOr7cY6j7gHeob75D5_d/view?usp=sharing][img]]
+#+END_QUOTE
 *Plan de iteraciones*
+#+BEGIN_QUOTE
+[[https://drive.google.com/file/d/1S3xi4FMB5nWCCXZ1MUMI5eR_lfqG7hHl/view?usp=sharing][img]]
+#+END_QUOTE
 *Descomposición de cada historia de usuario en tareas*
