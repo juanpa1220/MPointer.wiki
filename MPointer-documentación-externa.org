@@ -1,21 +1,21 @@
-Instituto Tecnológico de Costa Rica
-Sede Central
+*Instituto Tecnológico de Costa Rica*
+*Sede Central*
 
-Área de Ingeniería en Computadores
-Algoritmos y Estructuras de Datos I (CE-1103)
+*Área de Ingeniería en Computadores*
+*Algoritmos y Estructuras de Datos II*
 
-Proyecto #1 – MPointers
+*Proyecto #1 – MPointers*
 
-Elaborado por:
-Juan Pablo Martínez Brenes
+*Elaborado por:*
+*Juan Pablo Martínez Brenes*
 
-Profesor:
-Pedro Gutiérrez García
+*Profesor:*
+*Pedro Gutiérrez García*
 
-Grupo:
-01
+*Grupo: 01*
 
-28 de septiembre, 2018=
+*28 de septiembre, 2018*
+ 
 * Descripción del problema
 Este proyecto consiste en desarrollar un puntero cuya funcionalidad será encapsular cualquier tipo de dato y guardarlo en memoria para un posterior uso. El objetivo principal del proyecto es aprender a gestionar correctamente el uso de memoria en nuestros programas.
 En primera instancia, se deberán sobrecargar operadores para darle funcionalidad a nuestro puntero además de implementar algoritmos de ordenamiento en listas enlazadas para comprobar su eficiencia.
@@ -24,21 +24,21 @@ Posteriormente, se deberá implementar un servidor que funcionará por conexión
 * Planificación y administración del proyecto:
 La planificación y administración de este proyecto se basó en los principios mencionados en el articulo [[https://jpattonassociates.com/wp-content/uploads/2015/01/how_you_slice_it.pdf][It's All In How You Slice It]] (Patton, 2005).
 
-*Lista de features e historias de usuario*
+*** Lista de features e historias de usuario
     1.	Encapsular datos de cualquier tipo
     2.	Gestionar memoria mediante operadores sobrecargados
     3.	Administrar MPointer existentes en tiempo real
     4.	Comprobar funcionalidad
-*Distribución de historias de usuario por criticidad y secuencia de uso*
+*** Distribución de historias de usuario por criticidad y secuencia de uso
 #+BEGIN_QUOTE
 [[https://drive.google.com/file/d/1KqTgmYdnOV-MfvmMR9oBtl78ukDyNQgl/view?usp=sharing][img]]
 #+END_QUOTE
-*Minimal system span*
+*** Minimal system span
 #+BEGIN_QUOTE
 [[https://drive.google.com/file/d/1Sx50R5aBr82itOr7cY6j7gHeob75D5_d/view?usp=sharing][img]]
 #+END_QUOTE
-*Plan de iteraciones*
+*** Plan de iteraciones
 #+BEGIN_QUOTE
 [[https://drive.google.com/file/d/1S3xi4FMB5nWCCXZ1MUMI5eR_lfqG7hHl/view?usp=sharing][img]]
 #+END_QUOTE
-*Descomposición de cada historia de usuario en tareas*
+*** Descomposición de cada historia de usuario en tareas
