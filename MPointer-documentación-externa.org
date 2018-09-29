@@ -57,7 +57,7 @@ Tareas para =Gestionar memoria mediante operadores sobrecargados=:
 Tareas para =Administrar MPointer existentes en tiempo real=:
 1. Crear una clase MPointerGC que lleve el control de los MPointers existentes
 Tareas para =Comprobar funcionalidad=:
-1. Implementar los algoritmos de ordenamiento =QuickSort=, =BubbleSort= e =insertionSort= que usarán MPointers internamente
+1. Implementar los algoritmos de ordenamiento =QuickSort=, =BubbleSort= e =InsertionSort= que usarán MPointers internamente
 2. Crear un servidor que permitirá gestionar MPointers desde un cliente
 
 *** Asignación de historias de usuario a cada miembro del equipo
@@ -69,13 +69,17 @@ Tareas para =Comprobar funcionalidad=:
 * Diseño
 *** Diagrama de clases
 #+BEGIN_QUOTE
-img
+[[https://drive.google.com/file/d/1HocOiOsvuDVWqBX05AW_BYPuYijdz4a6/view?usp=sharing][img]]
 #+END_QUOTE
 
 
 
 * Implementación
 *** Descripción de las estructuras de datos desarrolladas
-1. Lista enlazada simple: La lista enlazada es una estructura de datos que enlazada nodos que contienen datos de interés, y estos tienen un único enlace hacia el nodo siguiente, excepto el último nodo que enlaza a null que sirve para indicar el fin de la lista. Se utiliza para clasificar datos.
+1. Lista enlazada simple: La lista enlazada es una estructura de datos que enlazada nodos que contienen datos de interés, y estos tienen un único enlace hacia el nodo siguiente, excepto el último nodo que enlaza a nulo que sirve para indicar el fin de la lista. Se utiliza para clasificar y guardar datos.
+2. Lista doblemente enlazada: Al igual que la lista enlazada simple, la lista doblemente enlazada se utiliza para clasificar y guardar datos. Funciona de manera muy similar con la variación de que todos los nodos están doblemente enlazados para poder recorrer la lista en ambos sentidos
 *** Descripción de algoritmos desarrollados
-*** Problemas encontrados
+Los principales algoritmos desarrollados en este proyecto son los siguientes:
+1. QuickSort: Este algoritmo utiliza un pivote para ir clasificando los datos que son menores o mayores a él respectivamente, luego el pivote cambia y se repite el proceso hasta que la lista esté ordenada.
+2. BubbleSort: Funciona revisando cada elemento de la lista que va a ser ordenada con el siguiente, intercambiándolos de posición si están en el orden equivocado
+3. InsertionSort: Este algoritmo ordena los datos conforme van ingresando a su estructura
