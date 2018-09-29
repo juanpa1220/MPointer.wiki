@@ -19,22 +19,22 @@ Grupo:
 
 ***
 
-*Descripción del problema*
+* Descripción del problema
 Este proyecto consiste en desarrollar un puntero cuya funcionalidad será encapsular cualquier tipo de dato y guardarlo en memoria para un posterior uso. El objetivo principal del proyecto es aprender a gestionar correctamente el uso de memoria en nuestros programas.
 En primera instancia, se deberán sobrecargar operadores para darle funcionalidad a nuestro puntero además de implementar algoritmos de ordenamiento en listas enlazadas para comprobar su eficiencia.
 Posteriormente, se deberá implementar un servidor que funcionará por conexión de sockets que recibirá archivos de tipo JSON para administrar memoria con MPointers desde la posición de un cliente.
 
-*Planificación y administración del proyecto:*
+* Planificación y administración del proyecto:
 La planificación y administración de este proyecto se basó en los principios mencionados en el articulo “It's All In How You Slice It” (Patton, 2005).
 
-* Lista de features e historias de usuario
+*Lista de features e historias de usuario*
     1.	Encapsular datos de cualquier tipo
     2.	Gestionar memoria mediante operadores sobrecargados
     3.	Administrar MPointer existentes en tiempo real
     4.	Comprobar funcionalidad
-* Distribución de historias de usuario por criticidad y secuencia de uso
-!https://goo.gl/images/pfG6VF!
-* Minimal system span
+*Distribución de historias de usuario por criticidad y secuencia de uso*
+[[https://goo.gl/images/pfG6VF]]
+*Minimal system span*
 
-* Plan de iteraciones
-* Descomposición de cada historia de usuario en tareas
+*Plan de iteraciones*
+*Descomposición de cada historia de usuario en tareas*
